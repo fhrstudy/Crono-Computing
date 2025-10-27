@@ -1,0 +1,244 @@
+/*======= ETIQUETAS GENERALES =======*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    margin: 0;
+}
+
+/*===================== INICIO =====================*/
+/*===================== INICIO =====================*/
+/*===================== INICIO =====================*/
+/*===================== INICIO =====================*/
+/*===================== INICIO =====================*/
+
+
+/*======= HEADER WITH NAV =======*/
+#header {
+    background-image: url("img/bgprincipal.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    color: #ffffff;
+    position: relative;
+}
+
+.bgPrincipal {
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+.principalText {
+    font-size: 70px;
+}
+
+.secondaryText {
+    font-size: 20px;
+}
+
+@media (max-width: 764px) {
+    .principalText {
+        font-size: 50px;
+    }
+
+    .secondaryText {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 500px) {
+    .principalText {
+        font-size: 30px;
+
+    }
+
+    .secondaryText {
+        font-size: 14px;
+    }
+}
+
+/*======= DESTACADOS SECTION=======*/
+.firstSection {
+    background-color: #f2f2f2;
+    padding: 24px;
+}
+
+.textSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.firstButton {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.firstButton:hover {
+    background-color: #0c66ed;
+    color: #ffffff;
+}
+
+.secondTitle {
+    width: 700px;
+    text-align: center;
+}
+
+@media (max-width: 764px) {
+    .secondTitle {
+        width: 500px;
+    }
+}
+
+@media (max-width: 500px) {
+    .secondTitle {
+        width: 100%;
+    }
+}
+
+.card {
+    width: 18rem;
+}
+
+@media (max-width: 500px) {
+    .card {
+        width: 100%;
+    }
+
+    .firstSection {
+        padding: 8px;
+    }
+}
+
+/*======= TESTIOMONIOS SECTION=======*/
+.secondSection {
+    padding: 24px;
+}
+
+.cardTestimonios {
+    width: 1000px;
+    text-align: left;
+}
+
+
+@media (max-width: 1200px) {
+    .cardTestimonios {
+        display: flex;
+        flex-direction: column;
+        width: auto;
+    }
+}
+
+/*======= PROVEEDORES SECTION=======*/
+.thirdSection {
+    background-color: #f2f2f2;
+    padding: 24px;
+
+}
+
+/*======= DESTACADOS SECTION=======*/
+.footer-social-icon:hover {
+    color: #000000 !important;
+}
+
+
+/*===================== TIENDA =====================*/
+/*===================== TIENDA =====================*/
+/*===================== TIENDA =====================*/
+/*===================== TIENDA =====================*/
+/*===================== TIENDA =====================*/
+
+
+/*======= CARRUSELSECTION=======*/
+
+/* Estilo para el título con la línea roja */
+.categoriaSection-tienda {
+    background-color: #f2f2f2;
+    padding: 24px;
+}
+
+.comprarNosotrosSection-tienda {
+    padding: 24px;
+}
+
+.componentesSection-tienda {
+    padding: 24px;
+    background-color: #f2f2f2;
+}
+
+
+/*===================== NOSOTROS =====================*/
+/*===================== NOSOTROS =====================*/
+/*===================== NOSOTROS =====================*/
+/*===================== NOSOTROS =====================*/
+/*===================== NOSOTROS =====================*/
+.nosotrosSection-Nosotros {
+    padding: 24px;
+    background-color: rgb(33, 37, 41);
+    height: 40vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+
+}
+
+.propositoSection-Nosotros {
+    padding: 24px;
+    background-color: #f2f2f2;
+}
+
+.historiaSection-Nosotros {
+    padding: 24px;
+}
+
+.historiaNosotros-padding {
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+@media (max-width: 1200px) {
+    .historiaNosotros-padding {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+}
+
+/*===================== CONTACTO =====================*/
+/*===================== CONTACTO =====================*/
+/*===================== CONTACTO =====================*/
+/*===================== CONTACTO =====================*/
+/*===================== CONTACTO =====================*/
+
+.contactoSection-Contacto{
+    padding: 24px;
+}
+
+.preguntasSection-Nosotros{
+    padding: 24px;
+    background-color: #f2f2f2;
+}
+
+.preguntasSection-Nosotros {
+    padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+@media (max-width: 1200px) {
+    .preguntasSection-Nosotros {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+}
